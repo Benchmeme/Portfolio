@@ -1,16 +1,15 @@
 # Portfolio »
 > [!NOTE]
 > Not Finished Yet
-c
-> [!A]
-> Bc
+<br>
 > Of Benchmeme <br>
 
 ## Skript »
 > Coming soon, <br>
 > Going well, <br>
 > DM me and I will make you some skripts .
-
+> [!AHH]
+> bc
 
 ## Python »
 > Can code discord bots, <br>
